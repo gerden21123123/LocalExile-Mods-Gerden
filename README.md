@@ -7,8 +7,8 @@ Exile 3.29.3 client. Both moved here from the official
 
 | Mod | Version | What it does |
 |---|---|---|
-| [Forbidden Crafting](mods/forbiddencrafting/README.md) (`forbiddencrafting`) | 0.6.3 | Crafting currencies that move, empower and add modifiers: unique items', Necropolis, runesmithing, Labyrinth and Scourge ones, and a Forbidden Orb of Siphoning. Has a client half (LECE 1.8.0 or newer in the 1.x series). |
-| [Affliction Relics](mods/afflictionrelics/README.md) (`afflictionrelics`) | 1.0.6 | That Which Was Taken and Wildwood charms as natural drops. Server only. |
+| [Forbidden Crafting](mods/forbiddencrafting/README.md) (`forbiddencrafting`) | 0.6.4 | Crafting currencies that move, empower and add modifiers: unique items', Necropolis, runesmithing, Labyrinth and Scourge ones, and a Forbidden Orb of Siphoning. Has a client half (LECE 1.8.0 or newer in the 1.x series). |
+| [Affliction Relics](mods/afflictionrelics/README.md) (`afflictionrelics`) | 1.0.7 | That Which Was Taken and Wildwood charms as natural drops. Server only. |
 
 Each orb and each feature has its own switch in the mod's settings in Waypoint: turn off what you do not want.
 
